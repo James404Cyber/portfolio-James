@@ -16,7 +16,7 @@
   <a href="https://github.com/James404Cyber/James404-cyber"><img src="https://img.shields.io/github/stars/James404Cyber/James404-cyber?label=Profile%20Repo%20Stars&style=for-the-badge" alt="Profile repository stars" /></a>
 </div>
 
-I am a **Python & CLI Automation Developer** on GitHub. I focus on building lightweight Python tools, shell scripts, and automation utilities for Linux and Termux environments.
+I am a **Python & CLI Automation Facebook Developer** on GitHub. I focus on building lightweight Python tools, shell scripts, and automation utilities for Linux and Termux environments.
 
 ---
 
