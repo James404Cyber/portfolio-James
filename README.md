@@ -1,1 +1,65 @@
-README.md <p align="center">   <img src="https://raw.githubusercontent.com/James404-cyber/James404-cyber/main/James404.gif" alt="James404 GIF" width="300"/> </p>  <h1 align="center">Hi, I'm James 👋</h1> <p align="center">   <a href="https://git.io/typing-svg">     <img src="https://readme-typing-svg.demolab.com/?lines=HELLO+FRIENDS;WELCOME+TO+MY+GITHUB;FOLLOW+ME+FOR+COOL+PROJECTS&center=true&width=500&height=50" alt="Typing SVG">   </a> </p>  ---  ## 🚀 About Me - 🔭 Working on interesting projects   - 🌱 Learning new tech every day   - 💬 Ask me about Python, AI, and WebDev   - 📫 Reach me at: jamesmr283@gmail.com  ---  ## 📊 GitHub Stats <p align="center">   <img src="https://github-readme-stats.vercel.app/api?username=James404-cyber&show_icons=true&include_all_commits=true&theme=chartreuse-dark" /> </p>  <p align="center">   <img src="https://github-readme-stats.anuraghazra1.vercel.app/api/top-langs/?username=James404Cyber&layout=compact&theme=chartreuse-dark" /> </p>  ---  ## 🛠 Languages & Tools <p align="center">   <img src="https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" />   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000" />   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=fff" /> </p>  ---  ## 📺 Connect with Me <p align="center">   <a href="https://youtube.com/channel/UCgIVecO1e-lFuP_icxEL2mA">     <img src="https://img.shields.io/badge/Youtube-FF0014?style=for-the-badge&logo=youtube&logoColor=white" />   </a>   <a href="https://wa.me/96598064347">     <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />   </a>   <a href="https://www.facebook.com/share/1A4ScS8ofq/">     <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" />   </a>   <a href="https://www.tiktok.com/@james404cyber?_t=ZS-90u35Z7mfwI&_r=1">     <img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" />   </a> </p>  ---  <p align="center">Made with ❤️ by James</p>
+<div align="center">
+  <img src="https://githubusercontent.com" alt="James404Cyber Banner" width="100%" />
+</div>
+
+# Hi, I'm James 👋
+
+**"Learn & Focusing always ™"**
+
+<p align="left">
+  <img src="https://shields.io" alt="Followers" />
+  <img src="https://shields.io" alt="Public Repos" />
+  <img src="https://shields.io" alt="Total Stars" />
+</p>
+
+I am a **Python & CLI Automation Developer** on GitHub. I focus on building lightweight Python tools, shell scripts, and automation utilities for Linux and Termux environments.
+
+---
+
+### 🚀 About Me
+- 🔭 **Currently working on:** Python CLI tools, automation scripts, and AI-assisted projects
+- 🌱 **Learning:** Modern Web Development, AI Integration, and Backend Systems
+- 💻 **Environment:** Linux, Termux, Git & Python
+- 📍 **Location:** Kuwait
+
+---
+
+### ⭐ Featured & Pinned Projects
+Here are some of my popular repositories on GitHub:
+
+- **[PROHACK-FILE](https://github.com)** – Python-based CLI automation and multi-login workflow tool for Termux.
+- **[DUMP-ID](https://github.com)** – Automated numeric ID gathering and file-saving utility built with Python.
+- **[UserCrack](https://github.com)** – Fast terminal script collection for automated data handling.
+- **[Number](https://github.com)** – Lightweight Python utility for random numeric processing.
+- **[James404-cyber](https://github.com/James404Cyber/James404-cyber)** – Profile assets, web experiments, and Termux showcase.
+
+---
+
+### 🛠️ Languages & Tools
+![Python](https://shields.io)
+![Bash](https://shields.io)
+![HTML5](https://shields.io)
+![Linux](https://shields.io)
+![Git](https://shields.io)
+
+---
+
+### 📊 GitHub Stats
+<div align="center">
+  <img src="https://vercel.app" alt="James404Cyber's GitHub Stats" />
+  <br/>
+  <img src="https://vercel.app" alt="Top Languages" />
+</div>
+
+---
+
+### 🌐 Connect With Me
+- **GitHub:** [@James404Cyber](https://github.com/James404Cyber)
+- **Twitter (X):** [@James404Cyber](https://x.com)
+- **Instagram:** [@jame404404](https://instagram.com)
+- **TikTok:** [@James404Cyber](https://tiktok.com)
+
+---
+<div align="center">
+  Made with ❤️ by <b>Mr. James</b>
+</div>
