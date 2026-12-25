@@ -12,7 +12,7 @@
   <a href="https://wa.me/96598064347"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
   <br /><br />
   <a href="https://github.com/James404Cyber"><img src="https://img.shields.io/github/followers/James404Cyber?label=Followers&style=for-the-badge&logo=github" alt="GitHub followers" /></a>
-  <img src="https://img.shields.io/github/repos/James404Cyber?label=Public%20Repos&style=for-the-badge" alt="Public repositories" />
+  <img src="https://img.shields.io/badge/Public%20Repos-43-2ea44f?style=for-the-badge" alt="43 public repositories" />
   <a href="https://github.com/James404Cyber/James404-cyber"><img src="https://img.shields.io/github/stars/James404Cyber/James404-cyber?label=Profile%20Repo%20Stars&style=for-the-badge" alt="Profile repository stars" /></a>
 </div>
 
