@@ -25,13 +25,22 @@ I am a **Python & CLI Automation Developer** on GitHub. I focus on building ligh
 ---
 
 ### ⭐ Featured & Pinned Projects
-Here are some of my popular repositories on GitHub:
+Here are some of my popular repositories on GitHub with live Star & Fork counts:
 
-- **[PROHACK-FILE](https://github.com)** – Python-based CLI automation and multi-login workflow tool for Termux.
-- **[DUMP-ID](https://github.com)** – Automated numeric ID gathering and file-saving utility built with Python.
-- **[UserCrack](https://github.com)** – Fast terminal script collection for automated data handling.
-- **[Number](https://github.com)** – Lightweight Python utility for random numeric processing.
-- **[James404-cyber](https://github.com/James404Cyber/James404-cyber)** – Profile assets, web experiments, and Termux showcase.
+- **[PROHACK-FILE](https://github.com)** ![Stars](https://shields.io) ![Forks](https://shields.io)  
+  Python-based CLI automation and multi-login workflow tool for Termux.
+
+- **[DUM-ID](https://github.com)** ![Stars](https://shields.io) ![Forks](https://shields.io)  
+  Automated numeric ID gathering and file-saving utility built with Python.
+
+- **[UserCrack](https://github.com)** ![Stars](https://shields.io) ![Forks](https://shields.io)  
+  Fast terminal script collection for automated data handling.
+
+- **[Number](https://github.com)** ![Stars](https://shields.io) ![Forks](https://shields.io)  
+  Lightweight Python utility for random numeric processing.
+
+- **[James404-cyber](https://github.com/James404Cyber/James404-cyber)** ![Stars](https://shields.io) ![Forks](https://shields.io)  
+  Profile assets, web experiments, and Termux showcase.
 
 ---
 
