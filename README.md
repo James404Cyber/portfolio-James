@@ -9,6 +9,7 @@
   <a href="https://x.com/James404Cyber"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
   <a href="https://www.instagram.com/james404cyber/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram @james404cyber" /></a>
   <a href="https://www.tiktok.com/@James404Cyber"><img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" /></a>
+  <a href="https://wa.me/96598064347"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
   <br /><br />
   <a href="https://github.com/James404Cyber"><img src="https://img.shields.io/github/followers/James404Cyber?label=Followers&style=for-the-badge&logo=github" alt="GitHub followers" /></a>
   <img src="https://img.shields.io/github/repos/James404Cyber?label=Public%20Repos&style=for-the-badge" alt="Public repositories" />
