@@ -1,22 +1,19 @@
 <div align="center">
   <a href="https://github.com/James404Cyber">
-    <img src="https://avatars.githubusercontent.com/u/68128416?v=4" alt="James404Cyber GitHub profile picture" width="160" />
+    <img src="https://avatars.githubusercontent.com/u/68128416?v=4" alt="James404Cyber GitHub profile picture" width="150" />
   </a>
-  <br />
-  <a href="https://github.com/James404Cyber">
-    <img src="https://img.shields.io/github/followers/James404Cyber?label=Follow&style=social" alt="Follow James404Cyber on GitHub" />
-  </a>
+  <h1>Hi, I'm James 👋</h1>
+  <p><strong>"Learn & Focusing always ™"</strong></p>
+  <a href="https://github.com/James404Cyber"><img src="https://img.shields.io/badge/Follow_on_GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Follow James404Cyber on GitHub" /></a>
+  <br /><br />
+  <a href="https://x.com/James404Cyber"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://instagram.com/jame404404"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://www.tiktok.com/@James404Cyber"><img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" /></a>
+  <br /><br />
+  <a href="https://github.com/James404Cyber"><img src="https://img.shields.io/github/followers/James404Cyber?label=Followers&style=for-the-badge&logo=github" alt="GitHub followers" /></a>
+  <img src="https://img.shields.io/github/repos/James404Cyber?label=Public%20Repos&style=for-the-badge" alt="Public repositories" />
+  <a href="https://github.com/James404Cyber/James404-cyber"><img src="https://img.shields.io/github/stars/James404Cyber/James404-cyber?label=Profile%20Repo%20Stars&style=for-the-badge" alt="Profile repository stars" /></a>
 </div>
-
-# Hi, I'm James 👋
-
-**"Learn & Focusing always ™"**
-
-<p align="left">
-  <a href="https://github.com/James404Cyber"><img src="https://img.shields.io/github/followers/James404Cyber?label=Followers&style=social" alt="Followers" /></a>
-  <img src="https://img.shields.io/github/repos/James404Cyber?label=Public%20Repos" alt="Public Repositories" />
-  <a href="https://github.com/James404Cyber/James404-cyber"><img src="https://img.shields.io/github/stars/James404Cyber/James404-cyber?label=Profile%20Repo%20Stars" alt="Profile Repository Stars" /></a>
-</p>
 
 I am a **Python & CLI Automation Developer** on GitHub. I focus on building lightweight Python tools, shell scripts, and automation utilities for Linux and Termux environments.
 
@@ -65,14 +62,6 @@ Here are some of my popular repositories on GitHub with live Star & Fork counts:
   <br/>
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=James404Cyber&layout=compact&theme=transparent" alt="Top Languages" />
 </div>
-
----
-
-### 🌐 Connect With Me
-- **GitHub:** [@James404Cyber](https://github.com/James404Cyber)
-- **Twitter (X):** [@James404Cyber](https://x.com/James404Cyber)
-- **Instagram:** [@jame404404](https://instagram.com/jame404404)
-- **TikTok:** [@James404Cyber](https://www.tiktok.com/@James404Cyber)
 
 ---
 <div align="center">
