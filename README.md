@@ -7,8 +7,8 @@
   <a href="https://github.com/James404Cyber"><img src="https://img.shields.io/badge/Follow_on_GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Follow James404Cyber on GitHub" /></a>
   <br /><br />
   <a href="https://x.com/James404Cyber"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-  <a href="https://www.instagram.com/james404cyber/"><img src="https://cdn.simpleicons.org/instagram/E4405F" alt="Instagram @james404cyber" width="32" height="32" /></a>
-  <a href="https://www.tiktok.com/@James404Cyber"><img src="https://cdn.simpleicons.org/tiktok/000000" alt="TikTok @James404Cyber" width="32" height="32" /></a>
+  <a href="https://www.instagram.com/james404cyber/"><img src="https://img.shields.io/badge/Instagram-181717?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="Instagram @james404cyber" /></a>
+  <a href="https://www.tiktok.com/@James404Cyber"><img src="https://img.shields.io/badge/TikTok-181717?style=for-the-badge&logo=tiktok&logoColor=25F4EE" alt="TikTok @James404Cyber" /></a>
   <a href="https://wa.me/96598064347"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
   <br /><br />
   <a href="https://github.com/James404Cyber"><img src="https://img.shields.io/github/followers/James404Cyber?label=Followers&style=for-the-badge&logo=github" alt="GitHub followers" /></a>
