@@ -7,7 +7,7 @@
   <a href="https://github.com/James404Cyber"><img src="https://img.shields.io/badge/Follow_on_GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Follow James404Cyber on GitHub" /></a>
   <br /><br />
   <a href="https://x.com/James404Cyber"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-  <a href="https://instagram.com/jame404404"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://www.instagram.com/james404cyber/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram @james404cyber" /></a>
   <a href="https://www.tiktok.com/@James404Cyber"><img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" /></a>
   <br /><br />
   <a href="https://github.com/James404Cyber"><img src="https://img.shields.io/github/followers/James404Cyber?label=Followers&style=for-the-badge&logo=github" alt="GitHub followers" /></a>
