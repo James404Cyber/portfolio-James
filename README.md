@@ -30,6 +30,9 @@ I am a **Python & CLI Automation Developer** on GitHub. I focus on building ligh
 ### ⭐ Featured & Pinned Projects
 Here are some of my popular repositories on GitHub with live Star & Fork counts:
 
+- **[HACKPRO](https://github.com/James404Cyber/HACKPRO)** ![Stars](https://img.shields.io/github/stars/James404Cyber/HACKPRO?style=flat-square) ![Forks](https://img.shields.io/github/forks/James404Cyber/HACKPRO?style=flat-square)  
+  One of my most-starred projects, with 60+ GitHub stars.
+
 - **[PROHACK-FILE](https://github.com/James404Cyber/PROHACK-FILE)** ![Stars](https://img.shields.io/github/stars/James404Cyber/PROHACK-FILE?style=flat-square) ![Forks](https://img.shields.io/github/forks/James404Cyber/PROHACK-FILE?style=flat-square)  
   Python-based CLI automation and multi-login workflow tool for Termux.
 
