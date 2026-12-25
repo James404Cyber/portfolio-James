@@ -16,11 +16,11 @@
   <a href="https://github.com/James404Cyber/James404-cyber"><img src="https://img.shields.io/github/stars/James404Cyber/James404-cyber?label=Profile%20Repo%20Stars&style=for-the-badge" alt="Profile repository stars" /></a>
 </div>
 
+I am a **Python & CLI Automation Developer** on GitHub. I focus on building lightweight Python tools, shell scripts, and automation utilities for Linux and Termux environments.
+
 ---
 
 ### 🚀 About Me
-I'm James, a **Python and CLI automation developer** based in Kuwait. I build practical command-line tools, shell scripts, and lightweight automation for Linux and Termux, and I'm exploring web development, AI integration, and backend systems. I enjoy turning ideas into useful tools and sharing them with the GitHub community.
-
 - 🔭 **Currently working on:** Python CLI tools, automation scripts, and AI-assisted projects
 - 🌱 **Learning:** Modern Web Development, AI Integration, and Backend Systems
 - 💻 **Environment:** Linux, Termux, Git & Python
